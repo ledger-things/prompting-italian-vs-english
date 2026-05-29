@@ -83,11 +83,19 @@ I prompt sono in chiaro nelle cartelle `prompts/` di ciascun esperimento. Ogni f
 
 ## 📈 I grafici principali
 
-I tre grafici chiave del report sono disponibili come PNG ad alta risoluzione in `assets/`:
+I tre grafici chiave del report (PNG ad alta risoluzione in [`assets/`](assets/)):
 
-- `chart1_verbosity.png` — La verbosità sistematica dell'italiano
-- `chart2_positional.png` — Compliance posizionale (Asse A dello stress test)
-- `chart3_recall.png` — Recall per posizione dei fatti inseriti (Asse B)
+**La verbosità sistematica dell'italiano**
+
+[![La verbosità sistematica dell'italiano](assets/chart1_verbosity.png)](assets/chart1_verbosity.png)
+
+**Compliance posizionale (Asse A dello stress test)**
+
+[![Compliance posizionale](assets/chart2_positional.png)](assets/chart2_positional.png)
+
+**Recall per posizione dei fatti inseriti (Asse B)**
+
+[![Recall per posizione dei fatti inseriti](assets/chart3_recall.png)](assets/chart3_recall.png)
 
 Possono essere riusati per presentazioni o post citando questo repository.
 
