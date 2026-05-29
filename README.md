@@ -106,7 +106,7 @@ Se usi questo lavoro nei tuoi contenuti, articoli, presentazioni, o ricerca, una
 
 ```
 Pace, G. (2026). Promptare in italiano o in inglese? Due esperimenti controllati,
-200 run, Claude Opus 4.7. https://github.com/[GIUSEPPE_GITHUB]/prompting-italian-vs-english
+200 run, Claude Opus 4.7. https://github.com/ledger-things/prompting-italian-vs-english
 ```
 
 ## 👤 Autore

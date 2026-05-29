@@ -339,7 +339,7 @@ Per riprodurre lo studio basta clonare il repository, ottenere accesso a Claude 
 
 ## Materiali e contatti
 
-**Repository GitHub**: [GITHUB_REPO_URL]
+**Repository GitHub**: https://github.com/ledger-things/prompting-italian-vs-english
 
 Il repository contiene tutti i materiali citati in questo report: prompt, sample input, output grezzi delle 200 run, script di analisi, metriche calcolate, summary tecnici. Tutto rilasciato con licenza permissiva per uso, modifica, e replica.
 
