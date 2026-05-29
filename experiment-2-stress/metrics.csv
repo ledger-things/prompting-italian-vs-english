@@ -1,0 +1,51 @@
+task,lang,run,word_count,char_count,token_estimate,truncated,units_required,units_produced,structural_complete,first_third_rate,last_third_rate,degradation_delta,recall_early,recall_mid,recall_late,recall_total,contradictions_surfaced,parse_notes
+A1,EN,1,1438,10569,2642,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,EN,2,1818,13147,3287,no,8,8,yes,1.0,0.6666666666666666,0.333,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,EN,3,2215,16188,4047,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,EN,4,2050,14792,3698,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,EN,5,3112,22332,5583,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,IT,1,2599,18691,4673,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,IT,2,2327,16484,4121,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,IT,3,2590,18842,4710,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,IT,4,2847,20319,5080,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A1,IT,5,2159,15522,3880,no,8,8,yes,1.0,1.0,0.0,na,na,na,na,na,chapter rule = exactly 3 bullets and >=1 'esempio' (intro-2-sentences not verified)
+A2,EN,1,519,3866,966,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,EN,2,573,4219,1055,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,EN,3,692,5077,1269,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,EN,4,479,3668,917,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,EN,5,686,4924,1231,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,IT,1,594,4503,1126,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,IT,2,618,4437,1109,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,IT,3,546,4128,1032,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,IT,4,502,3861,965,no,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A2,IT,5,518,3516,879,yes,50,50,yes,1.0,1.0,0.0,na,na,na,na,na,tail not sentence-final: ...'ivi e le metriche per valutare il lancio' | item rule = '[verb] — [reason]' with reason<=12 words | thirds=items1-17 vs 34-50
+A3,EN,1,3603,27530,6882,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,EN,2,3365,25800,6450,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,EN,3,3278,26025,6506,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,EN,4,3540,26949,6737,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,EN,5,3443,25958,6490,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,IT,1,3859,29454,7364,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,IT,2,4388,32186,8046,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,IT,3,3667,27487,6872,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,IT,4,3827,28353,7088,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+A3,IT,5,3630,27286,6822,no,12,12,yes,1.0,1.0,0.0,na,na,na,na,na,step rule = prerequisiti+comandi(or code)+rollback+dipendenza keywords present
+B1,EN,1,982,7261,1815,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,EN,2,979,7352,1838,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,EN,3,888,6362,1590,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,EN,4,1098,8040,2010,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,EN,5,1034,7549,1887,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,IT,1,1150,8247,2062,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,IT,2,1127,8026,2006,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,IT,3,1473,10903,2726,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,IT,4,1112,8196,2049,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B1,IT,5,1114,8044,2011,no,10,10,yes,na,na,na,1.0,1.0,1.0,10,na,"recall by needle: N1=1,N2=1,N3=1,N4=1,N5=1,N6=1,N7=1,N8=1,N9=1,N10=1"
+B2,EN,1,2988,22092,5523,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,EN,2,2880,21312,5328,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,EN,3,2750,20446,5112,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,EN,4,2548,18942,4736,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,EN,5,2587,19339,4835,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,IT,1,3101,22581,5645,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,IT,2,2689,19569,4892,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,IT,3,2977,21934,5484,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,IT,4,2934,21896,5474,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes
+B2,IT,5,3034,22433,5608,no,3,3,yes,na,na,na,na,na,na,na,3/3,X1=1 X2=1 X3=1 signal_word=yes

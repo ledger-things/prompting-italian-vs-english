@@ -1,0 +1,12 @@
+Di seguito il confronto tra le due proposte commerciali secondo le dimensioni richieste.
+
+| Dimensione | Proposta A – Fornitore Alfa | Punteggio A | Proposta B – Fornitore Beta | Punteggio B |
+|---|---|---|---|---|
+| Costo totale | 85.000 euro, sensibilmente più economica, ma il prezzo non include il rischio economico del lock-in triennale. | 8 | 110.000 euro più supporto a consumo, quindi più cara nel costo iniziale e con costi futuri variabili e incerti. | 5 |
+| Tempi di delivery | 4 mesi con team dedicato di 3 persone on-site nel primo mese, tempistiche più rapide e presidio iniziale forte. | 8 | 6 mesi con team di 2 persone in remoto, delivery più lenta e minore presenza diretta nelle fasi critiche. | 5 |
+| Rischio di implementazione | Esperienza in 2 progetti di settore e integrazione garantita, ma tecnologia proprietaria e lock-in di 3 anni aumentano il rischio strategico nel medio periodo. | 6 | 15 progetti CRM completati (seppur primo nel nostro settore), open-source senza lock-in e codice di proprietà del cliente riducono il rischio di dipendenza. | 7 |
+| Fit strategico con il business | Buona aderenza immediata grazie all'esperienza di settore, ma il vincolo contrattuale triennale limita flessibilità e autonomia future. | 6 | Maggiore autonomia tecnologica, proprietà del codice e assenza di lock-in offrono un fit strategico più sostenibile nel lungo termine. | 8 |
+
+Vincitore: dipende dalla priorità. Per costo e velocità immediati vince Alfa; per autonomia e sostenibilità di lungo periodo vince Beta. Sul fit strategico complessivo, Beta è leggermente preferibile.
+
+In sintesi, la Proposta A (Alfa) è la scelta migliore se l'obiettivo prioritario è contenere il budget e andare in produzione rapidamente con un fornitore già esperto nel nostro settore, accettando però un vincolo di lock-in di 3 anni che riduce la flessibilità futura. La Proposta B (Beta) costa di più e richiede più tempo, ma elimina la dipendenza dal fornitore grazie all'open-source e alla proprietà del codice, garantendo maggiore controllo e sostenibilità nel lungo periodo nonostante la prima esperienza nel nostro settore. Se la decisione è guidata da una visione strategica pluriennale e dalla volontà di evitare il vincolo contrattuale, raccomando la Proposta B; se invece prevalgono esigenze di budget, time-to-market e di un partner con track record settoriale, la Proposta A resta la più razionale. Per un giudizio definitivo sarebbe utile quantificare i costi attesi del supporto a consumo di Beta e l'impatto economico del lock-in di Alfa.

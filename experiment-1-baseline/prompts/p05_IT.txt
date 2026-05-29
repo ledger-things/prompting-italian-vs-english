@@ -1,0 +1,7 @@
+Confronta le seguenti due proposte commerciali su queste dimensioni: costo totale, tempistiche di delivery, rischio implementativo, fit strategico con il nostro business. Per ogni dimensione: assegna un punteggio da 1 a 10 a entrambe le proposte e giustifica in una sola frase. Alla fine, dichiara un vincitore con una motivazione di massimo 30 parole. Output in formato tabella seguito da paragrafo conclusivo.
+
+Proposta A - Fornitore Alfa
+Implementazione CRM completa. Costo totale: 85.000 euro. Tempi di delivery: 4 mesi. Team dedicato di 3 persone on-site per il primo mese. Tecnologia proprietaria, integrazione con i sistemi esistenti garantita ma con vincolo di lock-in contrattuale di 3 anni. Esperienza pregressa in 2 progetti nel nostro settore. Supporto post-go-live incluso per 6 mesi.
+
+Proposta B - Fornitore Beta
+Implementazione CRM su piattaforma open-source. Costo totale: 110.000 euro. Tempi di delivery: 6 mesi. Team di 2 persone in modalita' remota. Nessun vincolo di lock-in, codice di proprieta' del cliente. Prima esperienza nel nostro settore ma 15 progetti CRM completati in altri ambiti. Supporto post-go-live a consumo, non incluso nel prezzo base.

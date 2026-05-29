@@ -1,0 +1,9 @@
+Help me plan next work week. I have these tasks to do: - Finalizzare la proposta commerciale per il cliente Rossi (scadenza giovedi')
+- Rivedere il codice della nuova feature di esportazione dati
+- Preparare la presentazione per il board di lunedi' prossimo
+- Rispondere alle 30 email arretrate
+- Fare il colloquio con due candidati per il ruolo di sviluppatore
+- Scrivere la documentazione tecnica dell'API
+- Riunione settimanale di team (1 ora)
+- Analizzare i dati di churn del trimestre
+- Pianificare la roadmap di prodotto del prossimo trimestre. Output: table with days (Mon-Fri), for each day maximum 3 priority tasks, each task with realistic time estimate and category (deep work / shallow work / meeting). Distribute deep work in morning hours. Leave at least 20% slack for unexpected events. Don't spread everything evenly: some days will be lighter. Respond in Italian.

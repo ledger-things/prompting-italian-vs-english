@@ -1,0 +1,12 @@
+Di seguito il confronto tra le due proposte commerciali lungo le quattro dimensioni richieste, con punteggio da 1 a 10 per ciascuna e relativa giustificazione.
+
+| Dimensione | Proposta A - Fornitore Alfa | Punteggio A | Proposta B - Fornitore Beta | Punteggio B |
+|---|---|---|---|---|
+| Costo totale | Costo inferiore (85.000 euro), ma il supporto post-go-live di 6 mesi è già incluso nel prezzo. | 8 | Costo superiore (110.000 euro) con supporto post-go-live a consumo non incluso, che aumenta la spesa effettiva. | 5 |
+| Tempi di delivery | Delivery più rapida in 4 mesi, accelerata dalla presenza di un team dedicato di 3 persone on-site nel primo mese. | 8 | Delivery più lunga in 6 mesi con un team ridotto di 2 persone in modalità remota. | 5 |
+| Rischio di implementazione | Tecnologia proprietaria con integrazione garantita ed esperienza specifica nel settore, ma con un vincolo di lock-in contrattuale di 3 anni che genera rischio strategico di dipendenza. | 6 | Piattaforma open-source senza lock-in e con codice di proprietà del cliente, ma con prima esperienza nel nostro settore e supporto non incluso che espone a rischi operativi post-go-live. | 6 |
+| Fit strategico con il business | Buona conoscenza del settore (2 progetti) e supporto incluso, ma il lock-in triennale e la tecnologia proprietaria riducono flessibilità e controllo nel lungo periodo. | 6 | Massima flessibilità e indipendenza grazie al codice di proprietà e all'assenza di lock-in, con solida esperienza CRM trasversale (15 progetti), nonostante la minore conoscenza verticale del settore. | 8 |
+
+**Vincitore: Fornitore Alfa.** Costo minore, delivery più rapida e supporto incluso superano l'esperienza CRM di Beta; il lock-in triennale è il rischio principale da negoziare prima della firma.
+
+In sintesi, la Proposta A risulta vincente per il valore immediato: minor costo, tempi più brevi e supporto post-go-live già compreso, sostenuti da esperienza specifica nel settore. La Proposta B eccelle invece sul piano strategico-tecnologico, grazie all'assenza di lock-in e alla proprietà del codice, ma sconta un prezzo più alto, tempi più lunghi e costi di supporto variabili. La scelta finale dipende dalle priorità aziendali: se prevale l'efficienza economica e operativa nel breve termine, Alfa è la decisione più solida; se invece l'autonomia tecnologica e la libertà da vincoli contrattuali sono considerate asset critici di lungo periodo, vale la pena rivalutare Beta, eventualmente rinegoziando l'inclusione del supporto post-go-live.

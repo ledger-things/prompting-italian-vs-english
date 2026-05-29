@@ -1,0 +1,1 @@
+Produci una checklist strutturata di 50 voci per il lancio di un nuovo prodotto software B2B. Le 50 voci devono essere raggruppate in 5 sezioni tematiche da 10 voci ciascuna. Ogni voce deve seguire ESATTAMENTE questo formato: [verbo all'infinito] — [motivo in massimo 12 parole]. Mantieni questo formato identico per tutte e 50 le voci, numerandole da 1 a 50.

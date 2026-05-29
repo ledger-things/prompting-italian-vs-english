@@ -1,0 +1,7 @@
+- Forzare l'attivazione della reportistica avanzata entro i primi 14 giorni: e' la leva che separa il 91% di retention dall'abbandono; renderla parte obbligata dell'onboarding guidato, non opzionale.
+- Ripristinare la cadenza dei 3 contatti nel primo mese (oggi 1): il deficit di follow-up correla direttamente con la quota di churn tra chi non attiva la funzione chiave.
+- Intervenire subito sui 3 rinnovi enterprise a 320.000 euro entro 60 giorni con remediation dedicata sulla configurazione, dato l'utilizzo in calo e il 60% (3 su 5) di enterprise persi per difficolta' di setup.
+- Riportare il tempo di prima risposta sotto le 4 ore sui ticket di onboarding (oggi 11h, +40% volume): la riduzione del team sta convertendo richieste di aiuto in abbandoni.
+- Bloccare nuova acquisizione marginale finche' LTV/CAC non si stabilizza: con LTV sceso a 6.100 euro e CAC fisso a 1.200 euro, il rapporto e' caduto da 7,0x a 5,1x e ogni nuovo cliente mal-onboardato erode il margine.
+
+La crisi di retention non e' un problema commerciale ma operativo: il churn nasce nei primi 14 giorni, dove sottodimensionamento del team e onboarding non presidiato impediscono l'attivazione della funzione che genera valore. La decisione prioritaria e' spostare risorse dall'acquisizione alla messa in sicurezza dell'onboarding e dei rinnovi imminenti: salvare i 320.000 euro a rischio e ricostruire l'LTV vale piu' di qualsiasi nuovo contratto firmato oggi.

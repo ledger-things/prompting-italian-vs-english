@@ -1,0 +1,1 @@
+Generate 10 ideas for launching a new B2B SaaS product. Mandatory constraints: each idea must be executable in 2 weeks, maximum budget 5,000 euros, target audience C-level decision-makers. Format for each idea: title (max 8 words) + concrete first step (max 15 words). Forbidden suggestions: webinars, free ebooks, launch discounts, generic social media posts. Respond in Italian.

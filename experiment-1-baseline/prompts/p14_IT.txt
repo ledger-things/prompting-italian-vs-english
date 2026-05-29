@@ -1,0 +1,9 @@
+Aiutami a pianificare la prossima settimana lavorativa. Ho questi task da fare: - Finalizzare la proposta commerciale per il cliente Rossi (scadenza giovedi')
+- Rivedere il codice della nuova feature di esportazione dati
+- Preparare la presentazione per il board di lunedi' prossimo
+- Rispondere alle 30 email arretrate
+- Fare il colloquio con due candidati per il ruolo di sviluppatore
+- Scrivere la documentazione tecnica dell'API
+- Riunione settimanale di team (1 ora)
+- Analizzare i dati di churn del trimestre
+- Pianificare la roadmap di prodotto del prossimo trimestre. Output: tabella con giorni (lun-ven), per ogni giorno massimo 3 task prioritari, ogni task con stima di tempo realistica e categoria (deep work / shallow work / meeting). Distribuisci il deep work nelle ore della mattina. Lascia almeno il 20% di slack per imprevisti. Non spalmare tutto: alcuni giorni saranno piu' leggeri.

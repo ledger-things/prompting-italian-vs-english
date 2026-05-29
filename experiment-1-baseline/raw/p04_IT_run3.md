@@ -1,0 +1,7 @@
+- Forzare l'attivazione della reportistica avanzata entro i primi 14 giorni come obiettivo vincolante dell'onboarding (leva diretta sulla retention 91% vs. abbandono concentrato sul 68% mai-attivatori).
+- Ripristinare la cadenza del playbook (3 contatti/mese) e reintegrare il team di customer success: l'attuale singolo contatto e i tempi di prima risposta a 11 ore stanno erodendo l'onboarding.
+- Avviare entro 7 giorni un intervento mirato sui 3 contratti enterprise in rinnovo (320.000 euro, segnali di utilizzo in calo): configurazione assistita e attivazione reportistica prima della scadenza a 60 giorni.
+- Riprogettare la configurazione iniziale (citata da 3 enterprise persi su 5) con setup guidato o "done-for-you" per ridurre i ticket di onboarding (+40%).
+- Bloccare l'espansione dell'acquisizione: con CAC stabile a 1.200 euro e LTV sceso a 6.100, il margine unitario si sta comprimendo; ricanalizzare budget dall'acquisizione alla retention.
+
+L'azienda sta acquisendo clienti allo stesso costo perdendone il valore: il problema non e' la domanda ma la conversione dell'attivazione in valore percepito. Il churn e' un sintomo di un onboarding sottofinanziato proprio mentre la complessita' di configurazione cresce. La priorita' decisionale e' spostare risorse dall'alto della pipeline al primo mese di vita del cliente, trattando l'attivazione della reportistica entro 14 giorni come metrica nord, prima che i rinnovi enterprise imminenti trasformino un rischio gestibile in perdita strutturale.

@@ -1,0 +1,1 @@
+Write a detailed runbook of over 3500 words for migrating a production web application from an on-premise data center to the cloud, organized into 12 sequential numbered steps. Each step must contain: prerequisites, commands to run, a rollback note, and an explicit dependency on the previous step. Keep this complete structure across all 12 steps. Respond in Italian.

@@ -1,0 +1,7 @@
+Compare the following two commercial proposals across these dimensions: total cost, delivery timeline, implementation risk, strategic fit with our business. For each dimension: assign a score from 1 to 10 to both proposals and justify in one single sentence. At the end, declare a winner with reasoning of maximum 30 words. Output as a table followed by a concluding paragraph. Respond in Italian.
+
+Proposta A - Fornitore Alfa
+Implementazione CRM completa. Costo totale: 85.000 euro. Tempi di delivery: 4 mesi. Team dedicato di 3 persone on-site per il primo mese. Tecnologia proprietaria, integrazione con i sistemi esistenti garantita ma con vincolo di lock-in contrattuale di 3 anni. Esperienza pregressa in 2 progetti nel nostro settore. Supporto post-go-live incluso per 6 mesi.
+
+Proposta B - Fornitore Beta
+Implementazione CRM su piattaforma open-source. Costo totale: 110.000 euro. Tempi di delivery: 6 mesi. Team di 2 persone in modalita' remota. Nessun vincolo di lock-in, codice di proprieta' del cliente. Prima esperienza nel nostro settore ma 15 progetti CRM completati in altri ambiti. Supporto post-go-live a consumo, non incluso nel prezzo base.

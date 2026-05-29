@@ -1,0 +1,1 @@
+Produce a structured 50-item checklist for launching a new B2B software product. The 50 items must be grouped into 5 themed sections of 10 items each. Every item must follow EXACTLY this format: [infinitive verb] — [reason in maximum 12 words]. Keep this format identical for all 50 items, numbering them from 1 to 50. Respond in Italian.
